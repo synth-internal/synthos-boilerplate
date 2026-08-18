@@ -1,0 +1,12 @@
+# Dependencies are reinstalled per build — never commit them.
+node_modules/
+
+# NOTE: `dist/` is intentionally NOT ignored. SynthOS hosting serves the
+# committed build with no deploy-time build step, so the built `dist/` must be
+# committed. See README.md.
+
+# Local env / editor noise
+.env
+.env.local
+*.local
+.DS_Store
